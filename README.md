@@ -39,6 +39,9 @@ Il server è stato ispezionato dalla FIMI e non presenta particolari problemi, p
 
 [Per windows](https://youtu.be/42Kz41jhDj4)
 
+# Come ottenere l'app sempre aggiornata tra una ricompilazione e l'altra
+https://www.youtube.com/watch?v=-h6lYc9GolA
+
 ## Le eccezioni in Avalonia
 
 Su android le eccezioni di Avalonia sono proprietarie e personalmente ho visto che loro fanno una grossa exception a la java invece di intercettarle tutte quante una per una e gestirle correttamente.
