@@ -26,6 +26,7 @@
     <PackageReference Include="MySqlConnector" />
     <PackageReference Include="ReactiveUI" />
     <PackageReference Include="ReactiveUI.Avalonia" />
+    <PackageReference Include="ReactiveUI.Binding.Avalonia" />
     <PackageReference Include="Splat" />
     <PackageReference Include="Tmds.DBus.Protocol" />
   </ItemGroup>
